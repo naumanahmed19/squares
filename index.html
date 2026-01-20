@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Squares - Word Puzzle Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>Squares</h1>
+            <div class="stats">
+                <span class="score">Score: <strong id="score">0</strong></span>
+                <span class="words-found">Words: <strong id="words-count">0</strong>/<strong id="total-words">0</strong></span>
+            </div>
+        </header>
+
+        <main>
+            <div class="game-container">
+                <div class="current-word" id="current-word"></div>
+                <div class="grid-container">
+                    <svg class="line-canvas" id="line-canvas" preserveAspectRatio="none"></svg>
+                    <div class="grid" id="grid"></div>
+                </div>
+                <div class="message" id="message"></div>
+            </div>
+
+            <div class="words-panel">
+                <div class="panel-header">
+                    <button class="tab active" data-tab="by-length">By Length</button>
+                    <button class="tab" data-tab="found">Found</button>
+                </div>
+                <div class="words-list" id="words-list"></div>
+            </div>
+        </main>
+
+        <div class="controls">
+            <button id="new-game" class="btn">New Game</button>
+            <button id="hint" class="btn">Hint</button>
+            <button id="shuffle" class="btn">Shuffle</button>
+        </div>
+
+        <div class="modal" id="win-modal">
+            <div class="modal-content">
+                <h2>🎉 Congratulations!</h2>
+                <p>You found all the words!</p>
+                <p>Final Score: <strong id="final-score">0</strong></p>
+                <button id="play-again" class="btn primary">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="words.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
